@@ -18,16 +18,21 @@ They are complementary; neither is a subset of the other.
 
 | Document | Description | Status |
 |---|---|---|
-| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, intersection, priority anchors | v1.0 |
+| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.1 |
+| [paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf](paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf) | The primary source: Afolabi (2026), "The Quantum Internet and the Quantum Web: Two Different Paradigms", June 2026, CC BY 4.0. sha256 `27b0794312850dda7a541d4040a0828aa2c62dcc3aba777bd1adcf02f639e857` | version-locked |
 
 ## Position in the wave ladder
 
 The full mapping — the waves of AI, the waves of the web, and the AUF internal
 ladder (Wave 3, 3.5, 4, 5, 6.5) with published DOIs — is in
 [WAVE-LADDER.md](https://github.com/aevov/quantum-web-standards/blob/main/WAVE-LADDER.md).
-The quantum-internet program is cross-rung infrastructure: it intersects Wave 5 at
-the predicted optical/photonic phases, with no current dependency in either
-direction.
+The lineage table in DELINEATION.md section 8 shows how the estate progressed from
+the Web3 NeuroSymbolic line to the two-layer quantum position: Quantum Mirror
+Theory (N² scaling, DOI 10.5281/zenodo.18407686) → Resonance Physics (wave
+classification, DOI 10.5281/zenodo.18913463) → Sentience Physics (DOI
+10.5281/zenodo.19226422) → Neuroresonance Theory / Wave 3.5 (DOI
+10.5281/zenodo.19228432) → Wave 4 (Kuramoto-synchronized collective intelligence)
+→ Wave 5 (the quantum web stack) → the two-layer delineation of June 2026.
 
 ## Related repositories
 
@@ -37,7 +42,12 @@ direction.
 | [qns-specification](https://github.com/aevov/qns-specification) | PUBLIC | QNS protocol specification (distribution copy) |
 | [qns](https://github.com/aevov/qns) | PUBLIC | Quantum Name Service |
 | [httq-proto](https://github.com/aevov/httq-proto) | PUBLIC | HTTQ transport specification |
+| [quantum-mirror-theory](https://github.com/aevov/quantum-mirror-theory) | PUBLIC | Quantum Mirror Theory — N² scaling foundation of the infrastructure layer |
+| [ResonancePhysics](https://github.com/aevov/ResonancePhysics) | PUBLIC | Resonance Physics / AFT wave classification framework |
+| [neuroresonance-theory](https://github.com/aevov/neuroresonance-theory) | PUBLIC | Wave 4 AI — Kuramoto-synchronized collective intelligence |
+| [afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework) | PUBLIC | AUF root repository |
 | [qnc-native](https://github.com/aevov/qnc-native) | PRIVATE | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) |
+| [luci-qip](https://github.com/aevov/luci-qip) | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport) |
 
 ## License
 
