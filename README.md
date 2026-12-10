@@ -18,7 +18,7 @@ They are complementary; neither is a subset of the other.
 
 | Document | Description | Status |
 |---|---|---|
-| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.2 |
+| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.3 |
 | [paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf](paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf) | The primary source: Afolabi (2026), "The Quantum Internet and the Quantum Web: Two Different Paradigms", June 2026, CC BY 4.0. sha256 `27b0794312850dda7a541d4040a0828aa2c62dcc3aba777bd1adcf02f639e857` | version-locked |
 
 ## Position in the wave ladder
@@ -50,7 +50,7 @@ below is read that way.
 | [ResonancePhysics](https://github.com/aevov/ResonancePhysics) | PUBLIC | Resonance Physics / AFT wave classification framework |
 | [neuroresonance-theory](https://github.com/aevov/neuroresonance-theory) | PUBLIC | Wave 4 AI — Kuramoto-synchronized collective intelligence |
 | [afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework) | PUBLIC | AUF root repository |
-| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340); opened to unauthenticated reads 2026-12-09, tip `74742d7` |
+| [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340); opened to unauthenticated reads 2026-12-09, tip `74742d7`. Renamed from `qnc-native` on 2026-12-10; the old URL answers 301 to this one |
 | `luci-qip` | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport) |
 
 ## License

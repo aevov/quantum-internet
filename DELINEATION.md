@@ -1,6 +1,6 @@
 # Quantum Internet vs Quantum Web: A Delineation
 
-Repository: quantum-internet. Status: specification, v1.2, 2026-12-09.
+Repository: quantum-internet. Status: specification, v1.3, 2026-12-10.
 Author: Babatope Afolabi. Publisher: WPWakanda LLC / Aevov AI Technologies.
 
 ---
@@ -152,8 +152,8 @@ infrastructure. The quantum web is the tap, not the plumbing.
 "Quantum-native" in the public specification repositories describes the protocol
 and state design — native naming, native transport, quantum-aware state
 organization — not operation on quantum hardware. Component claims (including
-`qnc-native`'s plain "No. Not yet." on quantum-native compute) are graded per
-repository.
+`quantum-lattice-cryptography`'s plain "No. Not yet." on quantum-native compute)
+are graded per repository.
 
 ### 3.3 Relationship to the external quantum-internet literature
 
@@ -205,7 +205,7 @@ Named and defined in the paper (section 4); adopted here verbatim in substance.
 | Naming | Not in scope; addressing is entanglement-defined in the literature | QNS `.q` / `.quantum`, mesh-resolved, no ICANN |
 | Primary actors | Quantum nodes, repeaters, end hosts | Humans and AI agents on the web |
 | Governance track | ITU-T, ETSI, IEEE (physical), IETF (transport) | A W3C-analogous body for HTTQ/QNS/QuantumFS standards; QNS IETF Internet-Draft as the beginning |
-| Internal artifacts | luci-qip (private), cr8OS-complete-quantum/quantum-web/ APL framework (private) | quantum-web-standards, qns-specification, qns, httq-proto (public); qnc-native (private) |
+| Internal artifacts | luci-qip (private), cr8OS-complete-quantum/quantum-web/ APL framework (private) | quantum-web-standards, qns-specification, qns, httq-proto, quantum-lattice-cryptography (public) |
 | Wave-ladder position | Cross-rung infrastructure program | Wave 5 of the AUF ladder |
 | Status of forward claims | Roadmap phases 6A–8 predicted; no hardware measurement as of 2026-12-09 | Specifications published; platform status per the paper is graded per repository |
 
@@ -231,8 +231,8 @@ Stated for this repository's readers, in both directions:
 2. The current public specification line (QNS v1.0, QDR v1.0, QDP, HTTQ) is
    graded per repository against classical-infrastructure implementations; those
    repositories state their own status honestly (for example `aevovq3-native`
-   carries the HTTQ stack with no mesh or platform dependency, and `qnc-native`
-   states its compute is not yet quantum-native).
+   carries the HTTQ stack with no mesh or platform dependency, and
+   `quantum-lattice-cryptography` states its compute is not yet quantum-native).
 3. A claim that the quantum web "is" the quantum internet, or that quantum
    internet infrastructure "solves" web naming, is a category error under this
    delineation.
@@ -275,7 +275,7 @@ paper itself:
 | 2026-03-26 | Neuroresonance Theory record, DOI 10.5281/zenodo.19228432 — Wave 3.5 of AUF | neuroresonance-theory |
 | 2026-04-02 | quantum-web-standards repository created — the public spec home | quantum-web-standards |
 | Jun 2026 | The two-layer paper: first formal specification of the quantum internet / quantum web distinction with the full AUF stack mapping | this repository, paper/ |
-| 2026-12-07 | qnc-native created — hybrid post-quantum record signing for the QNS naming layer | qnc-native |
+| 2026-12-06 | qnc-native created (renamed `quantum-lattice-cryptography` on 2026-12-10) — hybrid post-quantum record signing for the QNS naming layer | qnc-native |
 | 2026-12-09 | Wave-ladder documents published; this repository created | quantum-web-standards (WAVE-LADDER.md, REFERENCES.md), quantum-internet |
 
 The theory line feeding both layers: Quantum Mirror Theory (observer-substrate
@@ -296,11 +296,13 @@ REFERENCES.md in quantum-web-standards.
   Jun 2026 this paper as the first formal specification of the distinction.
 - quantum-web-standards repository: public, created 2026-04-02; wave-ladder and
   reference documents added 2026-12-09 (commit fd790ed).
-- qns-specification repository: public; first commit 2026-01-17 per the qnc-native
-  dated record.
-- qnc-native repository: public since 2026-12-09 (this document read it as private at v1.0
-  and v1.1, which was correct then), created 2026-12-07; hybrid ML-DSA-65/BIP-340
-  binding with per-claim test and mutation-check evidence in its README. Its `PROVENANCE.md`
+- qns-specification repository: public; first commit 2026-01-17 per the
+  quantum-lattice-cryptography dated record.
+- quantum-lattice-cryptography repository, named `qnc-native` until 2026-12-10: public since
+  2026-12-09 (this document read it as private at v1.0 and v1.1, which was correct then),
+  created 2026-12-06 -- GitHub `created_at` 2026-12-06T21:46:48Z, first commit `02c81db` at
+  2026-12-06T21:46:42Z. Hybrid ML-DSA-65/BIP-340 binding with per-claim test and mutation-check
+  evidence in its README; its `PROVENANCE.md`
   records the ML-KEM and ML-DSA dependency pins dated 2026-04-09 -- seven months and three
   weeks before the 2026-11-30 Anthropic lattices merge -- and names that commit as an anchor
   readable only from the private `cr8OS-complete-quantum` checkout.
@@ -325,7 +327,7 @@ REFERENCES.md in quantum-web-standards.
 | QNS naming service | qns | PUBLIC |
 | HTTQ transport specification | httq-proto | PUBLIC |
 | Quantum Mirror Theory / Resonance Physics / Sentience Physics records | quantum-mirror-theory, ResonancePhysics, auf-intelligence-suite | PUBLIC |
-| Hybrid post-quantum record signing | qnc-native | PUBLIC |
+| Hybrid post-quantum record signing | quantum-lattice-cryptography | PUBLIC |
 | Luci QIP — quantum internet infrastructure | luci-qip | PRIVATE |
 | APL quantum-internet framework | cr8OS-complete-quantum/quantum-web/ | PRIVATE |
 | Quantum web design paper | cr8OS-complete-quantum/papers/quantum-web-architecture.md | PRIVATE |
@@ -356,3 +358,35 @@ REFERENCES.md in quantum-web-standards.
   README.md names `luci-qip` without a hyperlink, because that repository is private and its
   URL answers 404 to a reader without access. The status line of this document and the
   DELINEATION.md row of the README document table carry v1.2.
+- v1.3, 2026-12-10: the repository this document called `qnc-native` was renamed to
+  `quantum-lattice-cryptography` on GitHub the same day, and `https://github.com/aevov/qnc-native`
+  answers 301 with a `location` header naming the new URL. Six places naming the repository took
+  the new name: section 3.2's component-claim sentence, section 5's Internal artifacts row,
+  section 6's numbered item 2, both of section 9's anchors for this repository and for
+  qns-specification, and section 10's repository map. Section 5's Internal artifacts row also
+  carried `qnc-native (private)`, a visibility claim that v1.2 did not reach; it now reads
+  `quantum-lattice-cryptography (public)`, which is the state measured on 2026-12-09 and
+  recorded in v1.2's entry. What keeps the old name is every mention that is a dated record or a
+  package identifier: section 8's opening sentence, which names the dated record the dates were
+  read from; section 8's lineage row for the creation date, which now carries the rename in
+  parentheses; v1.2's own entry above; and the Cargo package inside the repository, which is still
+  `qnc-native` in `Cargo.toml`, imported as `qnc_native` and shipped as the `qnc` binary. Renaming
+  the package is a separate change and has not been made. Inside that repository, its README took
+  the new name as its title and one error message in `tools/provenance-check.sh` now reads "run it
+  from the repository root"; no code, test or build logic changed.
+  A date correction in the same version. Section 8's lineage row and section 9's anchor said this
+  repository was created 2026-12-07. The reads are `created_at` 2026-12-06T21:46:48Z and first
+  commit `02c81db` at 2026-12-06T21:46:42Z, and both are on 2026-12-06 in UTC, so both rows now say
+  2026-12-06. The commands, both unauthenticated:
+
+  ```sh
+  curl -s https://api.github.com/repos/aevov/quantum-lattice-cryptography | jq -r .created_at
+  curl -s 'https://api.github.com/repos/aevov/quantum-lattice-cryptography/commits?per_page=100' \
+    | jq -r '.[].commit.committer.date' | LC_ALL=C sort | head -1
+  ```
+
+  The old name answers 301 rather than a `created_at`, so the read is on the new full name. The
+  2026-12-07 dates inside that repository are a different event -- the README's dated public record
+  landing in `4ca53db` at 2026-12-07T00:41Z, and `record.v2.json` landing in `2b6ee416` at
+  2026-12-07T02:04Z -- and are not changed here. The README document table row for this file and
+  the status line at the top of it carry v1.3.
