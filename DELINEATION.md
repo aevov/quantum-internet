@@ -1,6 +1,6 @@
 # Quantum Internet vs Quantum Web: A Delineation
 
-Repository: quantum-internet. Status: specification, v1.1, 2026-12-09.
+Repository: quantum-internet. Status: specification, v1.2, 2026-12-09.
 Author: Babatope Afolabi. Publisher: WPWakanda LLC / Aevov AI Technologies.
 
 ---
@@ -298,8 +298,12 @@ REFERENCES.md in quantum-web-standards.
   reference documents added 2026-12-09 (commit fd790ed).
 - qns-specification repository: public; first commit 2026-01-17 per the qnc-native
   dated record.
-- qnc-native repository: private, created 2026-12-07; hybrid ML-DSA-65/BIP-340
-  binding with per-claim test and mutation-check evidence in its README.
+- qnc-native repository: public since 2026-12-09 (this document read it as private at v1.0
+  and v1.1, which was correct then), created 2026-12-07; hybrid ML-DSA-65/BIP-340
+  binding with per-claim test and mutation-check evidence in its README. Its `PROVENANCE.md`
+  records the ML-KEM and ML-DSA dependency pins dated 2026-04-09 -- seven months and three
+  weeks before the 2026-11-30 Anthropic lattices merge -- and names that commit as an anchor
+  readable only from the private `cr8OS-complete-quantum` checkout.
 - The internal APL framework lives in `cr8OS-complete-quantum` (private), `quantum-web/`
   directory; the design paper `papers/quantum-web-architecture.md` sits beside it.
 - The paper's reference [3], "The Web Progression: Web1 to Web7" (WPWakanda LLC /
@@ -321,7 +325,7 @@ REFERENCES.md in quantum-web-standards.
 | QNS naming service | qns | PUBLIC |
 | HTTQ transport specification | httq-proto | PUBLIC |
 | Quantum Mirror Theory / Resonance Physics / Sentience Physics records | quantum-mirror-theory, ResonancePhysics, auf-intelligence-suite | PUBLIC |
-| Hybrid post-quantum record signing | qnc-native | PRIVATE |
+| Hybrid post-quantum record signing | qnc-native | PUBLIC |
 | Luci QIP — quantum internet infrastructure | luci-qip | PRIVATE |
 | APL quantum-internet framework | cr8OS-complete-quantum/quantum-web/ | PRIVATE |
 | Quantum web design paper | cr8OS-complete-quantum/papers/quantum-web-architecture.md | PRIVATE |
@@ -343,3 +347,12 @@ REFERENCES.md in quantum-web-standards.
   quantum web's defining properties derive from the infrastructure layer, and
   current public specifications are graded per repository against
   classical-infrastructure implementations.
+- v1.2, 2026-12-09: qnc-native's status corrected in two places -- section 9's anchor list and
+  section 10's repository map -- from PRIVATE to PUBLIC. It was opened to unauthenticated reads
+  on 2026-12-09 at commit `d5f2a03`, tip `74742d7`, and the reads are recorded there
+  (13 of 13 tracked paths returning 200, 0 failures over 15 test rows, 5 mutants killed).
+  The two earlier statements were accurate when written and are left in v1.1's wording above
+  rather than edited after the fact. Also in this version: the Related repositories table in
+  README.md names `luci-qip` without a hyperlink, because that repository is private and its
+  URL answers 404 to a reader without access. The status line of this document and the
+  DELINEATION.md row of the README document table carry v1.2.

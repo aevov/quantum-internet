@@ -18,7 +18,7 @@ They are complementary; neither is a subset of the other.
 
 | Document | Description | Status |
 |---|---|---|
-| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.1 |
+| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.2 |
 | [paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf](paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf) | The primary source: Afolabi (2026), "The Quantum Internet and the Quantum Web: Two Different Paradigms", June 2026, CC BY 4.0. sha256 `27b0794312850dda7a541d4040a0828aa2c62dcc3aba777bd1adcf02f639e857` | version-locked |
 
 ## Position in the wave ladder
@@ -34,7 +34,11 @@ classification, DOI 10.5281/zenodo.18913463) → Sentience Physics (DOI
 10.5281/zenodo.19228432) → Wave 4 (Kuramoto-synchronized collective intelligence)
 → Wave 5 (the quantum web stack) → the two-layer delineation of June 2026.
 
-## Related repositories
+## Related repositories (physical layer)
+
+Unpublished repositories are named without a link: the same URL answers 404 to a reader
+without access, so the link cannot be followed. The `luci-qip` row
+below is read that way.
 
 | Repository | Visibility | Role |
 |---|---|---|
@@ -46,8 +50,8 @@ classification, DOI 10.5281/zenodo.18913463) → Sentience Physics (DOI
 | [ResonancePhysics](https://github.com/aevov/ResonancePhysics) | PUBLIC | Resonance Physics / AFT wave classification framework |
 | [neuroresonance-theory](https://github.com/aevov/neuroresonance-theory) | PUBLIC | Wave 4 AI — Kuramoto-synchronized collective intelligence |
 | [afolabi-unified-framework](https://github.com/aevov/afolabi-unified-framework) | PUBLIC | AUF root repository |
-| [qnc-native](https://github.com/aevov/qnc-native) | PRIVATE | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340) |
-| [luci-qip](https://github.com/aevov/luci-qip) | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport) |
+| [qnc-native](https://github.com/aevov/qnc-native) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340); opened to unauthenticated reads 2026-12-09, tip `74742d7` |
+| `luci-qip` | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport) |
 
 ## License
 
