@@ -34,6 +34,15 @@ classification, DOI 10.5281/zenodo.18913463) → Sentience Physics (DOI
 10.5281/zenodo.19228432) → Wave 4 (Kuramoto-synchronized collective intelligence)
 → Wave 5 (the quantum web stack) → the two-layer delineation of June 2026.
 
+Those stage theories formalise a position stated as seven papers in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record
+names Ifá cosmology as the root, and the same papers are pages at
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
+The condition set that carries the position into a checkable form is
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The derivation runs from the
+position to the conditions to the substrate, so this repository is an implementation rung and adds no premise
+to that record.
+
 ## Related repositories (physical layer)
 
 Unpublished repositories are named without a link: the same URL answers 404 to a reader
