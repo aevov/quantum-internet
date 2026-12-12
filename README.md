@@ -62,6 +62,24 @@ below is read that way.
 | [quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography) | PUBLIC | Hybrid post-quantum record signing (ML-DSA-65 bound to BIP-340); opened to unauthenticated reads 2026-12-09, tip `74742d7`. Renamed from `qnc-native` on 2026-12-10; the old URL answers 301 to this one |
 | `luci-qip` | PRIVATE | Luci QIP — quantum internet infrastructure (AFT-v3 transport) |
 
+## Published pages
+
+The delineation this repository fixes is rendered as pages at
+[spaces/wpwakanda/quantum-internet](https://huggingface.co/spaces/wpwakanda/quantum-internet), served from
+https://wpwakanda-quantum-internet.static.hf.space: an index naming the two programs and the version-locked
+paper, a page carrying the criteria table, the three failure modes and the cross-layer interaction, and a
+priority page with the eight-row anchor table and where each date is read from. The sibling records for the
+application layer are [spaces/wpwakanda/quantum-web](https://huggingface.co/spaces/wpwakanda/quantum-web)
+and [spaces/wpwakanda/qns](https://huggingface.co/spaces/wpwakanda/qns); the estate index is
+[spaces/wpwakanda/aevov-site](https://huggingface.co/spaces/wpwakanda/aevov-site).
+
+The pages restate DELINEATION.md and this repository's own status rows, and add no claim.
+The derivation order the estate records is the position in
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution
+record names Ifá cosmology as the root, then the condition set in
+[aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence) that formalises it, then the
+records these pages render.
+
 ## License
 
 Documents in this repository are released under
