@@ -43,6 +43,18 @@ The condition set that carries the position into a checkable form is
 position to the conditions to the substrate, so this repository is an implementation rung and adds no premise
 to that record.
 
+The settlement record that turns a measured coherence contribution into an entitlement is
+[aevov/aevcoin](https://github.com/aevov/aevcoin), and it belongs to the application side of the boundary this
+repository fixes. Its layer table names the AEV credential as the native form of the third control plane, beside
+the `.q` name and HTTQ transport of the second, at
+[paper/aevcoin-waterchain.md:275-279](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L275-L279),
+and its record layer is the BIP-340 and ML-DSA-65 signing published in
+[aevov/quantum-lattice-cryptography](https://github.com/aevov/quantum-lattice-cryptography). Two limits travel
+with that relation. Under the criteria table in DELINEATION.md section 5 a credential is a signed record and not
+a transmitted quantum state, so nothing in it accrues to the infrastructure layer, and adding it to the related
+repositories table below would place it on the wrong side of the boundary. Separately, no file in this repository
+states a supply, an emission rule or a valuation: those belong to that record and to no document here.
+
 ## Related repositories (physical layer)
 
 Unpublished repositories are named without a link: the same URL answers 404 to a reader
