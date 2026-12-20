@@ -1,6 +1,6 @@
 # Quantum Internet vs Quantum Web: A Delineation
 
-Repository: quantum-internet. Status: specification, v1.3, 2026-12-10.
+Repository: quantum-internet. Status: specification, v1.4, 2026-12-20.
 Author: Babatope Afolabi. Publisher: WPWakanda LLC / Aevov AI Technologies.
 
 ---
@@ -236,7 +236,7 @@ Stated for this repository's readers, in both directions:
    repository by repository, which layer it implements and which tests grade it.
    `aevovq3-native` carries the HTTQ stack with no mesh or platform dependency, and
    `quantum-lattice-cryptography` grades the ML-DSA-65 and BIP-340 binding rule on
-   the host runtime, with its base-20 qudit carrier at phase 1 of its roadmap.
+   the host runtime, with its base-20 qudit carrier at phase 2 of its roadmap.
    Those reads bound a repository's scope; the defining properties of the layer come
    from the infrastructure dependency stated above.
 3. A claim that the quantum web "is" the quantum internet, or that quantum
@@ -396,3 +396,23 @@ REFERENCES.md in quantum-web-standards.
   landing in `4ca53db` at 2026-12-07T00:41Z, and `record.v2.json` landing in `2b6ee416` at
   2026-12-07T02:04Z -- and are not changed here. The README document table row for this file and
   the status line at the top of it carry v1.3.
+- v1.4, 2026-12-20: one figure corrected. Section 6's numbered item 2 said the base-20 qudit carrier
+  of `quantum-lattice-cryptography` sits "at phase 1 of its roadmap". The roadmap it cites gives that
+  number to a different section: `qns/ROADMAP.md:102` is "## Phase 1 — an arithmetic substrate in
+  Qassembly" and `qns/ROADMAP.md:128` is "## Phase 2 — the qudit representation". The item now reads
+  phase 2. The two headings were read at both commits this delineation's neighbours cite -- `221b1ab`
+  and `147db74` -- and are identical at each, so the figure was wrong when item 2 was written and was
+  not overtaken by a renumbering:
+
+  ```sh
+  git -C quantum-lattice-cryptography show 147db74:qns/ROADMAP.md | grep -n '^## Phase'
+  ```
+
+  The same figure was carried by three sibling surfaces, each naming the qudit carrier with the
+  roadmap number: the isomorphic-computing Hub card, the `cr8os-brax3-showcase` page's Graded scope
+  row, and that repository's Space copy. All three now read phase 2 as well, and the record that
+  states the published sentence -- `quantum-lattice-cryptography` `qns/ROADMAP.md`'s own closing
+  sentence at `147db74` -- reads phase 2. No other claim in this document changed: the delineation's
+  two-layer position, its criteria table, its visibility inventory and its priority anchors are the
+  text v1.3 published. The README document table row for this file and the status line at the top of
+  it carry v1.4.

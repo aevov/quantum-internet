@@ -18,7 +18,7 @@ They are complementary; neither is a subset of the other.
 
 | Document | Description | Status |
 |---|---|---|
-| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.3 |
+| [DELINEATION.md](DELINEATION.md) | Quantum internet vs quantum web: scope, criteria table, failure modes, governance, lineage, priority anchors | v1.4 |
 | [paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf](paper/Quantum-Internet-vs-Quantum-Web-Afolabi-2026.pdf) | The primary source: Afolabi (2026), "The Quantum Internet and the Quantum Web: Two Different Paradigms", June 2026, CC BY 4.0. sha256 `27b0794312850dda7a541d4040a0828aa2c62dcc3aba777bd1adcf02f639e857` | version-locked |
 
 ## Position in the wave ladder
