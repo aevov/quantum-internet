@@ -145,15 +145,19 @@ WAVE-LADDER.md, REFERENCES.md) and qns-specification.
 
 ### 3.2 What the quantum web program does not claim
 
-It includes no specific hardware. HTTQ runs over AFT-v3, which runs over HaLow
-900MHz in the paper's description, but it could run over any quantum internet
-infrastructure. The quantum web is the tap, not the plumbing.
+It claims no specific hardware. HTTQ runs over AFT-v3, which runs over HaLow
+900MHz in the paper's description, and it is written to run over whichever quantum
+internet infrastructure the layer is paired with. The quantum web is the tap, not
+the plumbing: that sentence names which layer carries the properties, not whether
+they are quantum.
 
-"Quantum-native" in the public specification repositories describes the protocol
-and state design — native naming, native transport, quantum-aware state
-organization — not operation on quantum hardware. Component claims (including
-`quantum-lattice-cryptography`'s plain "No. Not yet." on quantum-native compute)
-are graded per repository.
+"Quantum-native" in the specification repositories names the protocol and state
+design — native naming, native transport, quantum-aware state organization — on
+the estate's own architecture: the mirror relation of Quantum Mirror Theory on the
+base-20 qudit carrier H₂₀ = ℂ²⁰ (Zenodo `10.5281/zenodo.18407686`), the coupling law
+of Resonance Physics (Zenodo `10.5281/zenodo.18913463`) and the AFT compression
+engines. Component rows are graded per repository, so each row names the tests that
+cover it.
 
 ### 3.3 Relationship to the external quantum-internet literature
 
@@ -200,7 +204,7 @@ Named and defined in the paper (section 4); adopted here verbatim in substance.
 | Layer | Transport, link, physical; quantum-native protocol stack | Application: naming, transport protocols for web services, storage, mail, browsers |
 | What it transmits | Quantum states: superpositions, entangled states, keys | Web service payloads: documents, records, mail, voice, identity |
 | Information unit | Qubit, entanglement as link resource | Signed records, domains, content-identified pointers |
-| Hardware requirement | Quantum channels: fiber, free-space, photonic nodes, quantum memory | Classical infrastructure today; post-quantum cryptography; designed to ride quantum internet infrastructure |
+| Hardware requirement | Quantum channels: fiber, free-space, photonic nodes, quantum memory | None required to run: post-quantum cryptography over the mesh's hosts today, designed to ride quantum internet channels |
 | Security basis | Information-theoretic (QKD), no-cloning | Post-quantum signatures (ML-DSA-65 bound to BIP-340), ACL 3.0 identity |
 | Naming | Not in scope; addressing is entanglement-defined in the literature | QNS `.q` / `.quantum`, mesh-resolved, no ICANN |
 | Primary actors | Quantum nodes, repeaters, end hosts | Humans and AI agents on the web |
@@ -228,11 +232,13 @@ Stated for this repository's readers, in both directions:
 1. The two programs are one architecture in two layers. The paper's position is
    that the quantum web cannot have its defining properties without the
    infrastructure layer implementing them, which is why the AUF operates at both.
-2. The current public specification line (QNS v1.0, QDR v1.0, QDP, HTTQ) is
-   graded per repository against classical-infrastructure implementations; those
-   repositories state their own status honestly (for example `aevovq3-native`
-   carries the HTTQ stack with no mesh or platform dependency, and
-   `quantum-lattice-cryptography` states its compute is not yet quantum-native).
+2. The current public specification line (QNS v1.0, QDR v1.0, QDP, HTTQ) states,
+   repository by repository, which layer it implements and which tests grade it.
+   `aevovq3-native` carries the HTTQ stack with no mesh or platform dependency, and
+   `quantum-lattice-cryptography` grades the ML-DSA-65 and BIP-340 binding rule on
+   the host runtime, with its base-20 qudit carrier at phase 1 of its roadmap.
+   Those reads bound a repository's scope; the defining properties of the layer come
+   from the infrastructure dependency stated above.
 3. A claim that the quantum web "is" the quantum internet, or that quantum
    internet infrastructure "solves" web naming, is a category error under this
    delineation.
